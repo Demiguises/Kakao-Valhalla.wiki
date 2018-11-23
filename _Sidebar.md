@@ -1,4 +1,4 @@
 #### 1:1 문의
-- https://open.kakao.com/o/sB95Xj5
+- https://goo.gl/A4HmtM
 #### open talk
-- https://open.kakao.com/o/go6Idb4
+- https://goo.gl/7ZgWje
