@@ -22,6 +22,6 @@
 ...
 
 ### How our codes shape valhalla for everyone.
-**Valhalla : 누구나 자신만의 무기로 자유롭게 싸울 수 있는 전장.**
+**Valhalla : 누구나 자신만의 무기로 자유롭게 싸울 수 있는 전사들의 성지.**
 
 ...
