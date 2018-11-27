@@ -1,4 +1,4 @@
-Welcome to the Kakao-Valhalla wiki!
+Welcome to the A2V wiki!
 
 ## Table of contents
 
